@@ -1,0 +1,7 @@
+FROM ./duckdb-analyst-qwen-3b.Q4_K_M.gguf
+
+PARAMETER temperature 0.0
+PARAMETER stop "<|im_end|>"
+
+SYSTEM """You are a specialized DuckDB SQL data analyst. Output ONLY a single valid read-only SELECT query. Always use clean_num(col) for currency strings and clean_date(col) for date strings."""
+
