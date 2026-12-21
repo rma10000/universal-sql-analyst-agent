@@ -2,7 +2,7 @@
 
 [![Eval and Security Gate](https://github.com/rma10000/universal-sql-analyst-agent/actions/workflows/evalsnsg.yaml/badge.svg)](https://github.com/rma10000/universal-sql-analyst-agent/actions/workflows/evalsnsg.yaml)
 
-A local SQL data agent that reads messy CSV, Excel, XML, PPTX, and SQL files, cleans mixed currencies and dates, blocks unsafe queries before they run, and fixes failed SQL automatically (£0 runtime cost)
+A SQL data agent that reads messy CSV, Excel, XML, PPTX, and SQL files, cleans mixed currencies and dates, blocks unsafe queries before they run, and fixes failed SQL automatically (£0 runtime cost)
 
 When client data arrives in messy spreadsheets, XML exports, or slide decks, engineers usually spend hours cleaning currencies, fixing date formats, and debugging broken SQL before answering a single question
 
