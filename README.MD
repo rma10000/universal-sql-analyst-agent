@@ -165,7 +165,7 @@ Project Structure layout
 
 @@  universal-sql-analyst-agent/ @@
 
-  ├── .github/workflows/evalsnsg.yml     # Automated pytest and SQL firewall checks
+  ├── .github/workflows/evalsnsg.yaml     # Automated pytest and SQL firewall checks
 + ├── app.py                             # CLI entry point, file/BI flags, and local query logs
 + ├── Modelfile                          # Ollama config for loading custom GGUF weights
 + ├── pyproject.toml                     # Project metadata and Python dependencies
